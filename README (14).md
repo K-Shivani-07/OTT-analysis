@@ -52,10 +52,6 @@ ott-analytics-project/
 4. Run `python sql/02_advanced_analysis.py` for window-function analysis and Power BI summary table exports
 5. Open `powerbi/ott_dashboard.pbix` in Power BI Desktop to explore the interactive dashboard
 
-## Dashboard Preview
-
-![Dashboard Screenshot](charts/dashboard_preview.png)
-
 ## Dataset
 
 The dataset (`ott_movies_clean_unique.csv`) contains 2,500 titles split across Netflix, Prime Video, and Hotstar, covering 7 genres, 6 countries, and 5 languages, with metrics for rating, votes, weighted rating, engagement score, popularity score, and trending score.
