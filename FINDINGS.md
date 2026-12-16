@@ -92,13 +92,3 @@ Average rating climbed steadily from 2018 (7.47) through 2021 (7.51), then rever
 
 ---
 
-## Visual Evidence
-
-**Correlation structure across all numeric metrics:**
-![Correlation Heatmap](./charts/chart8_correlation_heatmap.png)
-
-**Rating vs. popularity, showing the ceiling effect:**
-![Rating vs Popularity](./charts/chart7_rating_vs_popularity.png)
-
-**Platform engagement distribution, showing Prime Video's volatility:**
-![Platform Engagement](./charts/chart6_platform_engagement.png)
